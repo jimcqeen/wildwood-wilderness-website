@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildwood Wilderness</title>
+    <style>
+        /* Reset & basic styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body {
+            background: #1b2a1f;
+            color: #f0f0f0;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            background: rgba(0,0,0,0.5);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        header h1 {
+            font-size: 1.8rem;
+            color: #a0d08f;
+        }
+        nav a {
+            color: #f0f0f0;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #a0d08f;
+        }
+        .hero {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 90vh;
+            background: url('https://i.imgur.com/7Q0PzGh.jpg') center/cover no-repeat;
+            position: relative;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            top:0;
+            left:0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #a0d08f;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        .hero button {
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 8px;
+            background: #a0d08f;
+            color: #1b2a1f;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .hero button:hover {
+            background: #8bc173;
+        }
+        .disclaimer {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #d0d0d0;
+            max-width: 500px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Wildwood Wilderness</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#media">Media</a>
+            <a href="#buy">Buy</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Survive, Explore, Thrive</h2>
+            <p>Embark on your journey through the untamed Wildwood Wilderness. Early access available now!</p>
+            <button onclick="alert('Redirecting to purchase page...')">Get Early Access</button>
+            <p class="disclaimer">The current price is for early access and may decrease in future updates. Buy now to support development!</p>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Wildwood Wilderness. All rights reserved.
+    </footer>
+</body>
+</html>
